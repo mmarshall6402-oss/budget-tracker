@@ -5,8 +5,8 @@ import requests
 
 app = Flask(__name__)
 
-SUPABASE_URL = os.environ.get("SUPABASE_URL", "https://eqfostfkvngrlsrpndhh.supabase.co")
-SUPABASE_KEY = os.environ.get("SUPABASE_KEY", "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImVxZm9zdGZrdm5ncmxzcnBuZGhoIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzQ1Mjk5NTUsImV4cCI6MjA5MDEwNTk1NX0.1wKu1OCIhAoAA-OlOqIJ0q9zYcWyoVLlbijh68mwwEU")
+SUPABASE_URL = os.environ["SUPABASE_URL"]  # set in your shell / host, never hardcode
+SUPABASE_KEY = os.environ["SUPABASE_KEY"]
 
 HEADERS = {
     "apikey": SUPABASE_KEY,

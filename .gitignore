@@ -1,3 +1,10 @@
+venv/
 env/
+.venv/
 __pycache__/
 *.pyc
+*.log
+*.zip
+.env
+budget.json
+aws/

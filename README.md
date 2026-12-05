@@ -16,3 +16,14 @@ Track your **income**, **expenses**, **weekly salary**, and **current balance** 
 - Built using **Python, Flask, HTML, and CSS**
 
 ---
+
+---
+
+## Run locally
+
+```bash
+python3 -m venv venv && source venv/bin/activate
+pip install -r requirements.txt
+export SUPABASE_URL=https://<your-project>.supabase.co SUPABASE_KEY=<anon key>
+flask --app app run
+```
